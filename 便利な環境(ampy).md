@@ -1,10 +1,12 @@
 ampy コマンドが便利です。MicroPython 環境に対して、シリアル接続でファイル管理のコマンドを使うことができます。
 
+## インストール
+
 python環境を構築後pipでインストール
 
 `pip3 install adafruit-ampy`
 
-### 簡単な使い方
+## 簡単な使い方
 
 `ampy -p シリアルポート名 COMMAND [パラメータ]...`
 
