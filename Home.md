@@ -40,6 +40,20 @@ SPIKE PRIME HUBのディレクトリ構成とスロット管理ファイルの�
      'project_id': 'Tt6uqnH7skVy', 
      'created': 1619763176180 }
 ```
+
+### spike-toolsを使う
+
+純正ソフトウェア無しでもスロット領域を作ってプログラムをダウンロードすることが可能。
+
+https://github.com/nutki/spike-tools
+
+おそらくSPIKEのファームウェアのバージョンの関係で改変しないとそのままでは動かない。
+
+jsonのパラメータで、 'type': 'python' と 'project_id' : '...' が必要。project_id は何でも動くが、何に使われいてるか不明。
+
+このツールでも単一ファイルしか送ることはできないので、追加のファイルは個別に ampy で転送する。
+
+
 ## コードの転送
 
 ampy で /projetcs フォルダへ転送します。スタートファイルは `__init__.py` でなければいけません。
@@ -58,15 +72,6 @@ ampy で /projetcs フォルダへ転送します。スタートファイルは 
 
  ` ampy -p /dev/ttyS4 put app /project/41475/app `
 
-### spike-toolsを使う
-
-https://github.com/nutki/spike-tools
-
-おそらくSPIKEのファームウェアのバージョンの関係で改変しないとそのままでは動かない。
-
-jsonのパラメータで、 'type': 'python' と 'project_id' : '...' が必要。
-
-このツールでも単一ファイルしか送ることはできないので、追加のファイルは個別に ampy で転送する。
 
 ## 実行
 
