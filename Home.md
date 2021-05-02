@@ -51,6 +51,8 @@ https://github.com/nutki/spike-tools
 
 jsonのパラメータで、 'type': 'python' と 'project_id' : '...' が必要。project_id は何でも動くが、何に使われいてるか不明。
 
+`spikejsonrpc.py -t /dev/ttyS4 ファイル名 スロット番号 プロジェクト名`
+
 このツールでも単一ファイルしか送ることはできないので、追加のファイルは個別に ampy で転送する。
 
 
