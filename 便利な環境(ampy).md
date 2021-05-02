@@ -22,4 +22,9 @@ python環境を構築後pipでインストール
 | mkdir | リモートディレクトリの作成 |
 | rmdir | リモートディレクトりの削除 |
 
+***
+# spikejsonrpc
 
+SPIKE PRIMEのJSONコマンドを送るツール。
+
+https://github.com/nutki/spike-tools
