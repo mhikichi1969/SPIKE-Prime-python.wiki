@@ -23,8 +23,8 @@ python環境を構築後pipでインストール
 | rmdir | リモートディレクトりの削除 |
 
 ***
-# spikejsonrpc
+# spike-tools
 
-SPIKE PRIMEのJSONコマンドを送るツール。
+SPIKE PRIMEのJSONコマンドを送るツール。spikejsonrpc コマンドでSPIKEの操作ができる。
 
 https://github.com/nutki/spike-tools
